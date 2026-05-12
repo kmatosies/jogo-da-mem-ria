@@ -29,7 +29,11 @@ Jogo da memória interativo com cartas de emojis, níveis de dificuldade e conta
 - Melhorar responsividade para telas menores
 - Adicionar placar com recordes por dificuldade
 - Criar tela de início com instruções e tema personalizável
-- Fazer deploy (GitHub Pages, Vercel ou Netlify)
 
 ## Screenshots
 Imagens do projeto funcionando.
+
+<img width="1920" height="912" alt="image" src="https://github.com/user-attachments/assets/10dee0ac-e24f-458a-b0ee-ca080377c66a" />
+<img width="1920" height="912" alt="image" src="https://github.com/user-attachments/assets/18f1446f-ff43-4bdb-b61d-a8523e971446" />
+<img width="1920" height="912" alt="image" src="https://github.com/user-attachments/assets/dbb26450-d5e1-47ae-922a-5ec81db55878" />
+
